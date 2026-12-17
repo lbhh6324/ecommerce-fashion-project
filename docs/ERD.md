@@ -1,6 +1,6 @@
 # Sơ đồ ERD — Hệ thống TMĐT kính mắt Eyeloop
 
-Sơ đồ thực thể - quan hệ (ERD) cho **15 bảng cốt lõi** trong `apps/api/schema.sql` (PostgreSQL, đã loại bỏ hoàn toàn cột `ArUrl`).
+Sơ đồ thực thể - quan hệ (ERD) cho **15 bảng cốt lõi** trong `Apps/Api/schema.sql` (PostgreSQL, đã loại bỏ hoàn toàn cột `ArUrl`).
 
 ```mermaid
 erDiagram
