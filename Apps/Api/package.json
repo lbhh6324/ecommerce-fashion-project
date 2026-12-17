@@ -1,0 +1,25 @@
+{
+  "name": "@eyeloop/api",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "EYELOOP backend: Node.js (Express) + PostgreSQL",
+  "scripts": {
+    "dev": "node --env-file=.env --watch src/server.js",
+    "start": "node --env-file-if-exists=.env src/server.js",
+    "db:setup": "node --env-file=.env scripts/db-setup.js",
+    "db:content": "node --env-file=.env scripts/content-setup.js",
+    "db:seed-sql": "node scripts/make-seed.js",
+    "test": "node --env-file-if-exists=.env --test --test-concurrency=1 test/*.test.js",
+    "staff:create": "node --env-file=.env scripts/staff.js",
+    "staff:add": "node --env-file=.env scripts/staff.js"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "dependencies": {
+    "bcryptjs": "^3.0.3",
+    "express": "^5.3.0",
+    "pg": "^8.23.1"
+  }
+}
