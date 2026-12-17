@@ -1,0 +1,609 @@
+[
+  {
+    "slug": "gong-kinh-eyeloop-at120",
+    "sku": "AT-120",
+    "name": "Gọng kính EYELOOP AT120",
+    "subtitle": "Dáng mắt mèo thanh lịch",
+    "category": "Kính cận",
+    "price": 1390000,
+    "oldPrice": null,
+    "rating": 4.8,
+    "reviews": 18,
+    "colors": [
+      {
+        "name": "Đen nhám",
+        "hex": "#151515"
+      },
+      {
+        "name": "Hồng nhạt",
+        "hex": "#d9c4bd"
+      },
+      {
+        "name": "Nâu đồi mồi",
+        "hex": "#7a4a2a"
+      }
+    ],
+    "image": "/images/home-p1.jpg",
+    "images": [
+      "/images/home-p1.jpg",
+      "/images/list-p12.jpg"
+    ],
+    "badge": "Mới",
+    "frame_shape": "cat_eye",
+    "material": "acetate",
+    "nose_pad": "asian_fit",
+    "sizes": {
+      "frame_width_mm": 138,
+      "lens_width_mm": 52,
+      "bridge_mm": 17,
+      "temple_mm": 145,
+      "lens_height_mm": 41
+    }
+  },
+  {
+    "slug": "gong-kinh-eyeloop-at125",
+    "sku": "AT-125",
+    "name": "Gọng kính EYELOOP AT125",
+    "subtitle": "Dáng tròn vintage",
+    "category": "Kính cận",
+    "price": 1190000,
+    "oldPrice": 1390000,
+    "rating": 4.8,
+    "reviews": 73,
+    "colors": [
+      {
+        "name": "Nâu đồi mồi",
+        "hex": "#7a4a2a"
+      },
+      {
+        "name": "Đen nhám",
+        "hex": "#151515"
+      },
+      {
+        "name": "Be",
+        "hex": "#c8a084"
+      }
+    ],
+    "image": "/images/home-p2.jpg",
+    "images": [
+      "/images/home-p2.jpg",
+      "/images/list-p9.jpg"
+    ],
+    "badge": null,
+    "frame_shape": "round",
+    "material": "acetate",
+    "nose_pad": "asian_fit",
+    "sizes": {
+      "frame_width_mm": 134,
+      "lens_width_mm": 48,
+      "bridge_mm": 20,
+      "temple_mm": 145,
+      "lens_height_mm": 44
+    }
+  },
+  {
+    "slug": "gong-kinh-eyeloop-at130",
+    "sku": "AT-130",
+    "name": "Gọng kính EYELOOP AT130",
+    "subtitle": "Browline cổ điển",
+    "category": "Kính gọng",
+    "price": 1790000,
+    "oldPrice": null,
+    "rating": 4.9,
+    "reviews": 41,
+    "colors": [
+      {
+        "name": "Đen nhám",
+        "hex": "#151515"
+      },
+      {
+        "name": "Nâu đồi mồi",
+        "hex": "#7a4a2a"
+      },
+      {
+        "name": "Vàng gold",
+        "hex": "#c9a44c"
+      }
+    ],
+    "image": "/images/home-p3.jpg",
+    "images": [
+      "/images/home-p3.jpg",
+      "/images/list-p7.jpg"
+    ],
+    "badge": null,
+    "frame_shape": "browline",
+    "material": "mixed",
+    "nose_pad": "european_fit",
+    "sizes": {
+      "frame_width_mm": 141,
+      "lens_width_mm": 51,
+      "bridge_mm": 20,
+      "temple_mm": 145,
+      "lens_height_mm": 40
+    }
+  },
+  {
+    "slug": "gong-titanium-eyeloop-at215",
+    "sku": "AT-215",
+    "name": "Gọng titanium EYELOOP AT215",
+    "subtitle": "Titanium nguyên khối, chỉ 9 gram",
+    "category": "Kính gọng",
+    "price": 2490000,
+    "oldPrice": 2790000,
+    "rating": 4.9,
+    "reviews": 164,
+    "colors": [
+      {
+        "name": "Bạc",
+        "hex": "#c9ccd1"
+      },
+      {
+        "name": "Đen nhám",
+        "hex": "#151515"
+      },
+      {
+        "name": "Xám khói",
+        "hex": "#736f69"
+      }
+    ],
+    "image": "/images/home-p4.jpg",
+    "images": [
+      "/images/home-p4.jpg",
+      "/images/list-p6.jpg"
+    ],
+    "badge": "Bán chạy",
+    "frame_shape": "rectangle",
+    "material": "titanium",
+    "nose_pad": "asian_fit",
+    "sizes": {
+      "frame_width_mm": 139,
+      "lens_width_mm": 53,
+      "bridge_mm": 18,
+      "temple_mm": 145,
+      "lens_height_mm": 36
+    }
+  },
+  {
+    "slug": "gong-kinh-eyeloop-at220",
+    "sku": "AT-220",
+    "name": "Gọng kính EYELOOP AT220",
+    "subtitle": "Nhựa dẻo TR90 cho học sinh",
+    "category": "Kính cận",
+    "price": 890000,
+    "oldPrice": null,
+    "rating": 4.7,
+    "reviews": 97,
+    "colors": [
+      {
+        "name": "Đen nhám",
+        "hex": "#151515"
+      },
+      {
+        "name": "Xanh navy",
+        "hex": "#2b3a55"
+      },
+      {
+        "name": "Trong suốt",
+        "hex": "#e9ecef"
+      }
+    ],
+    "image": "/images/list-p9.jpg",
+    "images": [
+      "/images/list-p9.jpg",
+      "/images/list-p10.jpg"
+    ],
+    "badge": null,
+    "frame_shape": "rectangle",
+    "material": "tr90",
+    "nose_pad": "asian_fit",
+    "sizes": {
+      "frame_width_mm": 128,
+      "lens_width_mm": 48,
+      "bridge_mm": 16,
+      "temple_mm": 135,
+      "lens_height_mm": 34
+    }
+  },
+  {
+    "slug": "gong-kinh-eyeloop-at225",
+    "sku": "AT-225",
+    "name": "Gọng kính EYELOOP AT225",
+    "subtitle": "Oval kim loại mảnh",
+    "category": "Kính gọng",
+    "price": 1290000,
+    "oldPrice": null,
+    "rating": 4.8,
+    "reviews": 29,
+    "colors": [
+      {
+        "name": "Bạc",
+        "hex": "#c9ccd1"
+      },
+      {
+        "name": "Hồng nhạt",
+        "hex": "#d9c4bd"
+      },
+      {
+        "name": "Vàng gold",
+        "hex": "#c9a44c"
+      }
+    ],
+    "image": "/images/list-p12.jpg",
+    "images": [
+      "/images/list-p12.jpg",
+      "/images/list-p3.jpg"
+    ],
+    "badge": null,
+    "frame_shape": "oval",
+    "material": "stainless_steel",
+    "nose_pad": "european_fit",
+    "sizes": {
+      "frame_width_mm": 136,
+      "lens_width_mm": 50,
+      "bridge_mm": 19,
+      "temple_mm": 145,
+      "lens_height_mm": 38
+    }
+  },
+  {
+    "slug": "gong-kinh-eyeloop-at230",
+    "sku": "AT-230",
+    "name": "Gọng kính EYELOOP AT230",
+    "subtitle": "Vuông bản to cá tính",
+    "category": "Kính cận",
+    "price": 1490000,
+    "oldPrice": null,
+    "rating": 4.8,
+    "reviews": 58,
+    "colors": [
+      {
+        "name": "Đen nhám",
+        "hex": "#151515"
+      },
+      {
+        "name": "Nâu đồi mồi",
+        "hex": "#7a4a2a"
+      },
+      {
+        "name": "Trong suốt",
+        "hex": "#e9ecef"
+      }
+    ],
+    "image": "/images/list-p10.jpg",
+    "images": [
+      "/images/list-p10.jpg",
+      "/images/home-p2.jpg"
+    ],
+    "badge": null,
+    "frame_shape": "square",
+    "material": "acetate",
+    "nose_pad": "asian_fit",
+    "sizes": {
+      "frame_width_mm": 142,
+      "lens_width_mm": 52,
+      "bridge_mm": 18,
+      "temple_mm": 145,
+      "lens_height_mm": 45
+    }
+  },
+  {
+    "slug": "gong-titanium-at310",
+    "sku": "AT-310",
+    "name": "Gọng titanium AT310",
+    "subtitle": "Gọng tròn titanium siêu nhẹ",
+    "category": "Kính gọng",
+    "price": 2590000,
+    "oldPrice": null,
+    "rating": 5,
+    "reviews": 12,
+    "colors": [
+      {
+        "name": "Bạc",
+        "hex": "#c9ccd1"
+      },
+      {
+        "name": "Đen nhám",
+        "hex": "#151515"
+      },
+      {
+        "name": "Vàng gold",
+        "hex": "#c9a44c"
+      }
+    ],
+    "image": "/images/list-p6.jpg",
+    "images": [
+      "/images/list-p6.jpg",
+      "/images/home-p4.jpg"
+    ],
+    "badge": "Mới",
+    "frame_shape": "round",
+    "material": "titanium",
+    "nose_pad": "european_fit",
+    "sizes": {
+      "frame_width_mm": 134,
+      "lens_width_mm": 47,
+      "bridge_mm": 21,
+      "temple_mm": 145,
+      "lens_height_mm": 42
+    }
+  },
+  {
+    "slug": "gong-kinh-eyeloop-at315",
+    "sku": "AT-315",
+    "name": "Gọng kính EYELOOP AT315",
+    "subtitle": "Dáng phi công kim loại",
+    "category": "Kính gọng",
+    "price": 1690000,
+    "oldPrice": null,
+    "rating": 4.7,
+    "reviews": 26,
+    "colors": [
+      {
+        "name": "Bạc",
+        "hex": "#c9ccd1"
+      },
+      {
+        "name": "Vàng gold",
+        "hex": "#c9a44c"
+      }
+    ],
+    "image": "/images/list-p1.jpg",
+    "images": [
+      "/images/list-p1.jpg",
+      "/images/list-p8.jpg"
+    ],
+    "badge": null,
+    "frame_shape": "aviator",
+    "material": "stainless_steel",
+    "nose_pad": "european_fit",
+    "sizes": {
+      "frame_width_mm": 140,
+      "lens_width_mm": 55,
+      "bridge_mm": 15,
+      "temple_mm": 145,
+      "lens_height_mm": 48
+    }
+  },
+  {
+    "slug": "gong-kinh-eyeloop-at320",
+    "sku": "AT-320",
+    "name": "Gọng kính EYELOOP AT320",
+    "subtitle": "Nửa viền thanh lịch cho dân văn phòng",
+    "category": "Kính cận",
+    "price": 1590000,
+    "oldPrice": 1790000,
+    "rating": 4.9,
+    "reviews": 47,
+    "colors": [
+      {
+        "name": "Đen nhám",
+        "hex": "#151515"
+      },
+      {
+        "name": "Bạc",
+        "hex": "#c9ccd1"
+      },
+      {
+        "name": "Xanh navy",
+        "hex": "#2b3a55"
+      }
+    ],
+    "image": "/images/list-p7.jpg",
+    "images": [
+      "/images/list-p7.jpg",
+      "/images/home-p3.jpg"
+    ],
+    "badge": null,
+    "frame_shape": "browline",
+    "material": "mixed",
+    "nose_pad": "asian_fit",
+    "sizes": {
+      "frame_width_mm": 140,
+      "lens_width_mm": 52,
+      "bridge_mm": 18,
+      "temple_mm": 145,
+      "lens_height_mm": 38
+    }
+  },
+  {
+    "slug": "kinh-mat-eyeloop-s110",
+    "sku": "AT-S110",
+    "name": "Kính mát EYELOOP S110",
+    "subtitle": "Mắt mèo chống UV400",
+    "category": "Kính mát",
+    "price": 1390000,
+    "oldPrice": null,
+    "rating": 4.8,
+    "reviews": 22,
+    "colors": [
+      {
+        "name": "Đen nhám",
+        "hex": "#151515"
+      },
+      {
+        "name": "Nâu đồi mồi",
+        "hex": "#7a4a2a"
+      },
+      {
+        "name": "Hồng nhạt",
+        "hex": "#d9c4bd"
+      }
+    ],
+    "image": "/images/list-p2.jpg",
+    "images": [
+      "/images/list-p2.jpg",
+      "/images/list-p4.jpg"
+    ],
+    "badge": "Mới",
+    "frame_shape": "cat_eye",
+    "material": "acetate",
+    "nose_pad": "asian_fit",
+    "sizes": {
+      "frame_width_mm": 140,
+      "lens_width_mm": 53,
+      "bridge_mm": 18,
+      "temple_mm": 145,
+      "lens_height_mm": 44
+    }
+  },
+  {
+    "slug": "kinh-mat-eyeloop-s215",
+    "sku": "AT-S215",
+    "name": "Kính mát EYELOOP S215",
+    "subtitle": "Khung tròn, tròng phân cực",
+    "category": "Kính mát",
+    "price": 1590000,
+    "oldPrice": 1890000,
+    "rating": 4.8,
+    "reviews": 54,
+    "colors": [
+      {
+        "name": "Đen nhám",
+        "hex": "#151515"
+      },
+      {
+        "name": "Xanh rêu",
+        "hex": "#5c6a58"
+      },
+      {
+        "name": "Be",
+        "hex": "#c8a084"
+      }
+    ],
+    "image": "/images/list-p4.jpg",
+    "images": [
+      "/images/list-p4.jpg",
+      "/images/list-p2.jpg"
+    ],
+    "badge": null,
+    "frame_shape": "round",
+    "material": "acetate",
+    "nose_pad": "european_fit",
+    "sizes": {
+      "frame_width_mm": 138,
+      "lens_width_mm": 50,
+      "bridge_mm": 21,
+      "temple_mm": 145,
+      "lens_height_mm": 46
+    }
+  },
+  {
+    "slug": "kinh-mat-eyeloop-s220",
+    "sku": "AT-S220",
+    "name": "Kính mát EYELOOP S220",
+    "subtitle": "Phi công tròng phân cực",
+    "category": "Kính mát",
+    "price": 1890000,
+    "oldPrice": null,
+    "rating": 4.9,
+    "reviews": 133,
+    "colors": [
+      {
+        "name": "Bạc",
+        "hex": "#c9ccd1"
+      },
+      {
+        "name": "Vàng gold",
+        "hex": "#c9a44c"
+      },
+      {
+        "name": "Xám khói",
+        "hex": "#736f69"
+      }
+    ],
+    "image": "/images/list-p8.jpg",
+    "images": [
+      "/images/list-p8.jpg",
+      "/images/list-p1.jpg"
+    ],
+    "badge": "Bán chạy",
+    "frame_shape": "aviator",
+    "material": "stainless_steel",
+    "nose_pad": "european_fit",
+    "sizes": {
+      "frame_width_mm": 142,
+      "lens_width_mm": 58,
+      "bridge_mm": 14,
+      "temple_mm": 145,
+      "lens_height_mm": 50
+    }
+  },
+  {
+    "slug": "kinh-mat-eyeloop-s305",
+    "sku": "AT-S305",
+    "name": "Kính mát EYELOOP S305",
+    "subtitle": "Thể thao TR90, ôm mặt",
+    "category": "Kính mát",
+    "price": 990000,
+    "oldPrice": 1190000,
+    "rating": 4.7,
+    "reviews": 61,
+    "colors": [
+      {
+        "name": "Đen nhám",
+        "hex": "#151515"
+      },
+      {
+        "name": "Xám khói",
+        "hex": "#736f69"
+      },
+      {
+        "name": "Xanh navy",
+        "hex": "#2b3a55"
+      }
+    ],
+    "image": "/images/list-p11.jpg",
+    "images": [
+      "/images/list-p11.jpg",
+      "/images/list-p8.jpg"
+    ],
+    "badge": null,
+    "frame_shape": "square",
+    "material": "tr90",
+    "nose_pad": "asian_fit",
+    "sizes": {
+      "frame_width_mm": 144,
+      "lens_width_mm": 56,
+      "bridge_mm": 17,
+      "temple_mm": 140,
+      "lens_height_mm": 45
+    }
+  },
+  {
+    "slug": "kinh-mat-eyeloop-s310",
+    "sku": "AT-S310",
+    "name": "Kính mát EYELOOP S310",
+    "subtitle": "Chữ nhật titanium, tròng khói",
+    "category": "Kính mát",
+    "price": 2390000,
+    "oldPrice": null,
+    "rating": 4.9,
+    "reviews": 19,
+    "colors": [
+      {
+        "name": "Xám khói",
+        "hex": "#736f69"
+      },
+      {
+        "name": "Đen nhám",
+        "hex": "#151515"
+      }
+    ],
+    "image": "/images/home-p1.jpg",
+    "images": [
+      "/images/home-p1.jpg",
+      "/images/list-p11.jpg"
+    ],
+    "badge": null,
+    "frame_shape": "rectangle",
+    "material": "titanium",
+    "nose_pad": "asian_fit",
+    "sizes": {
+      "frame_width_mm": 141,
+      "lens_width_mm": 54,
+      "bridge_mm": 17,
+      "temple_mm": 145,
+      "lens_height_mm": 40
+    }
+  }
+]
