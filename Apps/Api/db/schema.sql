@@ -72,8 +72,6 @@ CREATE TABLE items (
   bridge_mm        numeric(5,1),
   temple_mm        numeric(5,1),
   lens_height_mm   numeric(5,1),
-  tryon_model_url  text,
-  tryon_model_type text,
   -- shown by the shop only
   web_category     text,           -- "Kính gọng", "Kính mát"…
   subtitle         text,
